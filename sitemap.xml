@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://sethgu.github.io/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://sethgu.github.io/</loc></url>
+  <url><loc>https://sethgu.github.io/publications.html</loc></url>
+  <url><loc>https://sethgu.github.io/cv.html</loc></url>
+  <url><loc>https://sethgu.github.io/whats-new.html</loc></url>
+  <url><loc>https://sethgu.github.io/en/</loc></url>
+  <url><loc>https://sethgu.github.io/en/publications.html</loc></url>
+  <url><loc>https://sethgu.github.io/en/cv.html</loc></url>
+  <url><loc>https://sethgu.github.io/en/whats-new.html</loc></url>
 </urlset>
