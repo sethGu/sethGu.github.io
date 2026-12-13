@@ -246,7 +246,8 @@ img {
   grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
   grid-template-areas:
     "research recent"
-    "selected recent";
+    "selected recent"
+    "datasets datasets";
   gap: clamp(1.8rem, 3.9vw, 2.75rem) clamp(1.5rem, 5.8vw, 4.2rem);
   margin-top: clamp(1.55rem, 4.1vw, 2.75rem);
 }
@@ -254,6 +255,7 @@ img {
 .research { grid-area: research; }
 .selected { grid-area: selected; }
 .recent { grid-area: recent; }
+.datasets { grid-area: datasets; min-width: 0; }
 
 .research-copy {
   margin-top: .8rem;
@@ -281,6 +283,16 @@ img {
   gap: .15rem;
   padding: .68rem 0;
   border-bottom: 1px solid var(--line);
+}
+
+.dataset-list {
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.dataset-list li {
+  display: block;
+  min-width: max-content;
 }
 
 .selected-list a,
@@ -534,7 +546,7 @@ a.event-photo:hover { box-shadow: 0 0 0 2px #b3c7dc; }
 
   .home-layout {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "research" "recent" "selected";
+    grid-template-areas: "research" "recent" "selected" "datasets";
   }
 
   .cv-grid,
